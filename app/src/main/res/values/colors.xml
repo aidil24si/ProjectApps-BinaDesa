@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bina_desa_orange">#FF9F43</color>
+    <color name="bina_desa_orange_dark">#E68A2E</color>
+    <color name="bina_desa_orange_light">#FFB46E</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="black">#212121</color>
+    <color name="background_gray">#F8F9FA</color>
+</resources>
