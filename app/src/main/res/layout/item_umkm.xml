@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginHorizontal="12dp"
+    android:layout_marginVertical="6dp"
+    app:cardCornerRadius="12dp"
+    app:cardElevation="3dp"
+    app:strokeWidth="0dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="12dp">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp">
+
+            <ImageView
+                android:id="@+id/imgUmkmProduct"
+                android:layout_width="80dp"
+                android:layout_height="80dp"
+                android:scaleType="centerCrop"
+                android:layout_marginRight="12dp"
+                android:src="@android:color/darker_gray" />
+
+            <TextView
+                android:id="@+id/tvUmkmName"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_toRightOf="@id/imgUmkmProduct"
+                android:layout_toLeftOf="@+id/btnDeleteUmkm"
+                android:text="Nama UMKM"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="@color/black" />
+
+            <TextView
+                android:id="@+id/tvUmkmCategory"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_toRightOf="@id/imgUmkmProduct"
+                android:layout_below="@id/tvUmkmName"
+                android:text="Kategori"
+                android:textSize="12sp"
+                android:textColor="@color/bina_desa_orange"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvUmkmOwner"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_toRightOf="@id/imgUmkmProduct"
+                android:layout_below="@id/tvUmkmCategory"
+                android:text="Pemilik: -"
+                android:textSize="12sp"
+                android:textColor="@android:color/darker_gray" />
+
+            <TextView
+                android:id="@+id/tvUmkmAddress"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_toRightOf="@id/imgUmkmProduct"
+                android:layout_below="@id/tvUmkmOwner"
+                android:text="Alamat: -"
+                android:textSize="11sp"
+                android:textColor="@android:color/darker_gray"
+                android:maxLines="1"
+                android:ellipsize="end" />
+
+            <ImageButton
+                android:id="@+id/btnDeleteUmkm"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentRight="true"
+                android:background="?android:attr/selectableItemBackground"
+                android:src="@android:drawable/ic_menu_delete"
+                android:contentDescription="Hapus UMKM" />
+
+        </RelativeLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="end">
+
+            <!-- Tombol Favorit -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnFavoriteUmkm"
+                style="@style/Widget.MaterialComponents.Button.TextButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Favorit"
+                android:textSize="12sp"
+                android:textColor="@color/bina_desa_orange"
+                app:icon="@android:drawable/btn_star_big_off"
+                app:iconTint="@color/bina_desa_orange"
+                android:layout_marginRight="4dp" />
+
+            <!-- Tombol WA -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnChatWa"
+                style="@style/Widget.MaterialComponents.Button.TextButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Hubungi WA"
+                android:textSize="12sp"
+                android:textColor="#25D366"
+                app:icon="@android:drawable/stat_sys_phone_call"
+                app:iconTint="#25D366"
+                android:layout_marginRight="8dp" />
+
+            <!-- Tombol Brosur Promosi -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnBrandingFlyer"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Brosur Promosi"
+                android:textSize="11sp"
+                android:textColor="@color/white"
+                android:textStyle="bold"
+                app:cornerRadius="6dp"
+                android:backgroundTint="@color/bina_desa_orange" />
+
+        </LinearLayout>
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

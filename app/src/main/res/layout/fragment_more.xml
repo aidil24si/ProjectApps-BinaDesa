@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/background_gray">
+
+    <!-- TabLayout untuk Menu Pilihan Tab (Materi Pertemuan 10) -->
+    <com.google.android.material.tabs.TabLayout
+        android:id="@+id/tabLayoutMore"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@android:color/white"
+        app:tabMode="fixed"
+        app:tabGravity="fill"
+        app:tabSelectedTextColor="@color/bina_desa_orange"
+        app:tabTextColor="@android:color/darker_gray"
+        app:tabIndicatorColor="@color/bina_desa_orange" />
+
+    <!-- ViewPager2 untuk Swap Antar Tab (Materi Pertemuan 10) -->
+    <androidx.viewpager2.widget.ViewPager2
+        android:id="@+id/viewPagerMore"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+</LinearLayout>
